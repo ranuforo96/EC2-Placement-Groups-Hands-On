@@ -37,3 +37,7 @@ Third group is now created
 
 <img width="964" height="1080" alt="image" src="https://github.com/user-attachments/assets/fccd5b01-4151-4274-9e2e-d214c602f1da" />
 
+Now that three groups are created, I will demonstrate how to launch an instance in a group
+
+<img width="943" height="1056" alt="image" src="https://github.com/user-attachments/assets/0dd8423b-d09e-4c85-9ade-e03fb818908e" />
+
