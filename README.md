@@ -25,3 +25,6 @@ I then created a second placement group titled my-critical-group and selected Sp
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1c348cac-195a-4544-865d-a706506a19c1" />
 
+Second group is now successfully created
+
+<img width="960" height="1080" alt="image" src="https://github.com/user-attachments/assets/18a78c00-120e-4827-9679-402857c45aa3" />
