@@ -13,3 +13,15 @@ Select create placement group
 
 <img width="928" height="1056" alt="image" src="https://github.com/user-attachments/assets/e1d63293-d221-46d1-ad1d-b044421869f7" />
 
+For this first setup, I named the placement group my-high-performance-group, chose Cluster as the placement strategy, and then clicked Create group in the bottom right
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2bbd2fa7-7680-49cb-b7c3-f5b74e110f96" />
+
+The placement group has now been created
+
+<img width="969" height="1080" alt="image" src="https://github.com/user-attachments/assets/f7a3bdfe-f2db-45cb-9a7f-52234a557c5a" />
+
+I then created a second placement group titled my-critical-group and selected Spread as my  placement strategy. I was then prompted to select a Spread level and chose Rack and continued by right-clicking Create group 
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1c348cac-195a-4544-865d-a706506a19c1" />
+
