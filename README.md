@@ -28,3 +28,12 @@ I then created a second placement group titled my-critical-group and selected Sp
 Second group is now successfully created
 
 <img width="960" height="1080" alt="image" src="https://github.com/user-attachments/assets/18a78c00-120e-4827-9679-402857c45aa3" />
+
+To wrap up, I made a third group called my-distributed-group and picked Partition for the placement strategy—where you can choose anywhere from 1 to 7 partitions—going with 4 for this example and selecting create group to finalize the creation
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/acc3cee2-100e-45a2-9713-a9a85f47d776" />
+
+Third group is now created
+
+<img width="964" height="1080" alt="image" src="https://github.com/user-attachments/assets/fccd5b01-4151-4274-9e2e-d214c602f1da" />
+
