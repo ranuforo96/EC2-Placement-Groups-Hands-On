@@ -33,11 +33,16 @@ To wrap up, I made a third group called my-distributed-group and picked Partitio
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/acc3cee2-100e-45a2-9713-a9a85f47d776" />
 
-Third group is now created
+The third group is now created
 
 <img width="964" height="1080" alt="image" src="https://github.com/user-attachments/assets/fccd5b01-4151-4274-9e2e-d214c602f1da" />
 
-Now that three groups are created, I will demonstrate how to launch an instance in a group
+Now that three groups are created, I will demonstrate how to launch an instance in a group. Select instances in the left navigation pane and right-click launch instances
 
 <img width="943" height="1056" alt="image" src="https://github.com/user-attachments/assets/0dd8423b-d09e-4c85-9ade-e03fb818908e" />
 
+Scroll down until you Advanced details and under that tab there is a drop-down arrow named Placement group name where you can select from your created placement groups
+
+<img width="960" height="1086" alt="image" src="https://github.com/user-attachments/assets/574efcbb-1d15-4e8f-a849-466e7409b0a1" />
+
+<img width="961" height="1080" alt="image" src="https://github.com/user-attachments/assets/ef33c71d-1c2c-42ab-8eb1-496085869902" />
